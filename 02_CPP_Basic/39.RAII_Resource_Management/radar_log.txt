@@ -1,0 +1,3 @@
+Target 1: X=300, Y=400
+Target 2: X=-800, Y=1700
+Target 3: X=600, Y=800
