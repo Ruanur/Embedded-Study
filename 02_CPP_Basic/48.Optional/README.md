@@ -107,7 +107,7 @@ return sum / targets_.size();
 
 ## 5. 테스트 및 결과
 
-제출한 `main()` 코드로 확인한 사례:
+`main()` 코드로 확인한 사례:
 
 | 테스트 | 기대 결과 | 확인 결과 |
 |---|---|---|
@@ -118,7 +118,7 @@ return sum / targets_.size();
 | 전체 목표물 평균 거리 | 2140.00mm | 일치 |
 | 비어 있는 Registry 평균 | `UNAVAILABLE` | 일치 |
 
-사용자가 제출한 실행 출력:
+실행 출력:
 
 ```text
 [Find By ID]
