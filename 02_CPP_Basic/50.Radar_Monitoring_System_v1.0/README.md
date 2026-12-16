@@ -88,7 +88,7 @@ g++ -Wall -Wextra -Wpedantic -std=c++17 -O2 main.cpp -o main.exe
 main.exe
 ```
 
-## 6. 실행 결과 (사용자가 제출한 실제 출력)
+## 6. 실행 결과
 
 ```text
 [Device]
